@@ -1,0 +1,15 @@
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\bin\Debug\net9.0\DataExportApp.Application.deps.json
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\bin\Debug\net9.0\DataExportApp.Application.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\bin\Debug\net9.0\DataExportApp.Application.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\bin\Debug\net9.0\DataExportApp.Domain.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\bin\Debug\net9.0\DataExportApp.Domain.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.csproj.AssemblyReference.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.AssemblyInfoInputs.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.AssemblyInfo.cs
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExpo.2D07D984.Up2Date
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\refint\DataExportApp.Application.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\DataExportApp.Application.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Data Capture & Export App\DataExportApp.Application\obj\Debug\net9.0\ref\DataExportApp.Application.dll
